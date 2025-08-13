@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="109.15" tests="16" skipped="0" failures="9" errors="0" timestamp="2025-07-28T08:59:31.845312400Z">
+<testcase classname="Cab Bookings" name="Verify all the present fields with valid input - #1.1" time="6.197">
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with valid input for "1"..........................passed
+And click the Book Now button...............................................passed
+Then verify the valid data..................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with valid input - #1.2" time="5.435">
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with valid input for "2"..........................passed
+And click the Book Now button...............................................passed
+Then verify the valid data..................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.1" time="5.65">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "1"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.2" time="6.55">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "2"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.3" time="6.125">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "3"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.4" time="6.834">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "4"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.5" time="4.928">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "5"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.6" time="7.297">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "6"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.7" time="12.751">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "7"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.8" time="6.151">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "8"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with invalid input - #1.9" time="11.902">
+<failure type="java.lang.AssertionError">
+<![CDATA[java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+</failure>
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When Enter all the fields with invalid input for "9"........................passed
+And click the Book Now button...............................................passed
+Then verify the invalid data................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Bookings" name="Verify all the present fields with empty input" time="8.695">
+<system-out><![CDATA[
+Given Navigate to booking page..............................................passed
+When click the Book Now button with empty fields............................passed
+Then verify the empty fields................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="cab services" name="Verify cab description is displayed correctly - #1.1" time="3.82">
+<system-out><![CDATA[
+Given Navigate to services page.............................................passed
+When click on "mini" service link...........................................passed
+Then verify image and details "mini" "Mini Cars"............................passed
+]]></system-out>
+</testcase>
+<testcase classname="cab services" name="Verify cab description is displayed correctly - #1.2" time="3.959">
+<system-out><![CDATA[
+Given Navigate to services page.............................................passed
+When click on "micro" service link..........................................passed
+Then verify image and details "micro" "Micro Cars"..........................passed
+]]></system-out>
+</testcase>
+<testcase classname="cab services" name="Verify cab description is displayed correctly - #1.3" time="4.039">
+<system-out><![CDATA[
+Given Navigate to services page.............................................passed
+When click on "Suv" service link............................................passed
+Then verify image and details "Suv" "Suv Cars"..............................passed
+]]></system-out>
+</testcase>
+<testcase classname="cab services" name="Verify cab description is displayed correctly - #1.4" time="6.587">
+<system-out><![CDATA[
+Given Navigate to services page.............................................passed
+When click on "sedan" service link..........................................passed
+Then verify image and details "sedan" "Sedan Cars"..........................passed
+]]></system-out>
+</testcase>
+</testsuite>

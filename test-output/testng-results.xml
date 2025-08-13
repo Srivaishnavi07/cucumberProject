@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="7" failed="9" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-28T14:27:31 IST" name="CabAutomationSuite" finished-at="2025-07-28T14:28:56 IST" duration-ms="84811">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-07-28T14:27:31 IST" name="CabTests" finished-at="2025-07-28T14:28:56 IST" duration-ms="84811">
+      <class name="com.cab.cucumber.runners.Runner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:27:31 IST" name="setUpClass" finished-at="2025-07-28T14:27:33 IST" duration-ms="1520" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@7e1ae693]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:27:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:27:41 IST" duration-ms="8064" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with valid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:27:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:27:46 IST" duration-ms="5530" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with valid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:27:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:27:51 IST" duration-ms="4965" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:27:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:27:56 IST" duration-ms="4996" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:27:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:01 IST" duration-ms="5033" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:07 IST" duration-ms="5511" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:12 IST" duration-ms="5080" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:17 IST" duration-ms="5164" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:22 IST" duration-ms="4705" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:22 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:27 IST" duration-ms="4831" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:32 IST" duration-ms="4915" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with invalid input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at org.junit.Assert.fail(Assert.java:87)
+at org.junit.Assert.assertTrue(Assert.java:42)
+at org.junit.Assert.assertTrue(Assert.java:53)
+at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:40 IST" duration-ms="8236" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all the present fields with empty input"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Cab Bookings"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:40 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:44 IST" duration-ms="3731" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify cab description is displayed correctly"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["cab services"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:44 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:47 IST" duration-ms="3499" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify cab description is displayed correctly"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["cab services"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:51 IST" duration-ms="4073" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify cab description is displayed correctly"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["cab services"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:51 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-28T14:28:56 IST" duration-ms="4447" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify cab description is displayed correctly"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["cab services"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.cab.cucumber.runners.Runner@5dda768f]" started-at="2025-07-28T14:28:56 IST" name="tearDownClass" finished-at="2025-07-28T14:28:56 IST" duration-ms="416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.cab.cucumber.runners.Runner -->
+    </test> <!-- CabTests -->
+  </suite> <!-- CabAutomationSuite -->
+</testng-results>

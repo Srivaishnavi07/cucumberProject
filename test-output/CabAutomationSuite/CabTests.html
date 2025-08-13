@@ -1,0 +1,286 @@
+<html>
+<head>
+<title>TestNG:  CabTests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>CabTests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>7/9/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jul 28 14:27:31 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>84 seconds (84811 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace921963890", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace921963890'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>4</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1900453377", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1900453377'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>5</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1556341915", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1556341915'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>4</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1578964260", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1578964260'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>5</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace244839708", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace244839708'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>4</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace56960427", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace56960427'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>4</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace949624372", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace949624372'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>5</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1747991614", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1747991614'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>4</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with invalid input", "Cab Bookings"</td>
+<td><div><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace320305128", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace320305128'><pre>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+</pre></div></td>
+<td>5</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify cab description is displayed correctly", "cab services"</td>
+<td></td>
+<td>3</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify cab description is displayed correctly", "cab services"</td>
+<td></td>
+<td>4</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with empty input", "Cab Bookings"</td>
+<td></td>
+<td>8</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify cab description is displayed correctly", "cab services"</td>
+<td></td>
+<td>4</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with valid input", "Cab Bookings"</td>
+<td></td>
+<td>8</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify cab description is displayed correctly", "cab services"</td>
+<td></td>
+<td>3</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+<tr>
+<td title='com.cab.cucumber.runners.Runner.runScenario()'><b>runScenario</b><br>Test class: com.cab.cucumber.runners.Runner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify all the present fields with valid input", "Cab Bookings"</td>
+<td></td>
+<td>5</td>
+<td>com.cab.cucumber.runners.Runner@5dda768f</td></tr>
+</table><p>
+</body>
+</html>

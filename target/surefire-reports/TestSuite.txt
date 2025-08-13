@@ -1,0 +1,76 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 16, Failures: 9, Errors: 0, Skipped: 0, Time elapsed: 110.7 s <<< FAILURE! -- in TestSuite
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](3) -- Time elapsed: 5.673 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](4) -- Time elapsed: 6.560 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](5) -- Time elapsed: 6.133 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](6) -- Time elapsed: 6.844 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](7) -- Time elapsed: 4.937 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](8) -- Time elapsed: 7.314 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](9) -- Time elapsed: 12.76 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](10) -- Time elapsed: 6.157 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
+com.cab.cucumber.runners.Runner.runScenario["Verify all the present fields with invalid input", "Cab Bookings"](11) -- Time elapsed: 11.91 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.cab.cucumber.definitions.Booking.verify_the_invalid_data(Booking.java:82)
+	at ✽.verify the invalid data(file:///C:/Users/sriva/eclipse-workspace/Agile_Cab_Sprint2/AgileQADelivery-TTP1QESA2520-Group5/src/test/java/com/cab/cucumber/features/Booking.feature:22)
+
