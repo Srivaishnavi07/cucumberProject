@@ -1,0 +1,8 @@
+<suite name="CabAutomationSuite" parallel="none">
+  <test name="CabTests">
+    <classes>
+      <class name="com.cab.cucumber.runners.Runner"/>
+    </classes>
+  </test>
+</suite>
+
